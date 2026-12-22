@@ -3,7 +3,6 @@
 #include "fullTime.h"
 #include "partTime.h"
 #include "commissionBased.h"
-#include <vector>
 using namespace std;
 
 int main()
