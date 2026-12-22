@@ -1,7 +1,6 @@
 #ifndef EMPLOYE_H
 #define EMPLOYE_H
 #include <iostream>
-#include "../string/string.h"
 using namespace std;
 class Employe{
 protected:
